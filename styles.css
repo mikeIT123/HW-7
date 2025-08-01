@@ -1,0 +1,55 @@
+.text-box h3:first-of-type {
+  color: pink;
+}
+
+#greycol {
+  color: grey;
+}
+
+.text-box div p {
+  color: red;
+}
+
+.text-box p:nth-of-type(3) {
+  color: green;
+}
+
+.yellow {
+  color: yellow;
+}
+
+/* === Завдання 2 === */
+
+/* Різні кольори для кожного дня */
+.day li:nth-child(1) {
+  color: blue;
+}
+.day li:nth-child(2) {
+  color: green;
+}
+.day li:nth-child(3) {
+  color: orange;
+}
+.day li:nth-child(4) {
+  color: purple;
+}
+.day li:nth-child(5) {
+  color: brown;
+}
+
+/* Псевдокласи стану */
+.day li:hover {
+  background-color: lightgray;
+}
+.day li:active {
+  font-weight: bold;
+}
+.day li:first-child {
+  text-transform: uppercase;
+}
+.day li:last-child {
+  font-style: italic;
+}
+.day li:nth-child(odd) {
+  background-color: #f0f0f0;
+}
